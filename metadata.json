@@ -1,0 +1,8 @@
+{
+  "name": "Shuvo Khan Portfolio",
+  "description": "A modern, high-performance portfolio website for Shuvo Khan, featuring a deep dark theme, electric blue accents, and an integrated Gemini AI assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
